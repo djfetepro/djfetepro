@@ -1,0 +1,55 @@
+﻿<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="DJFêtePro : Agence de DJ pour mariages au Québec à 999 \$ la soirée. Équipement complet (son, lumières, contrôleur DJ), animation et jeux sur demande. Partout au Québec : Montréal, Outaouais, Québec.">
+    <meta name="keywords" content="DJ mariage Québec, DJ mariage Montréal, DJ mariage Outaouais, DJ mariage Gatineau, animateur mariage, DJ soirée, DJ pas cher, animation mariage Québec">
+    <meta name="author" content="DJFêtePro">
+    <title>DJFêtePro - DJ Mariage Québec 999 \$</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <h1>DJFêtePro - 999 \$ la soirée</h1>
+        <p>Votre mariage inoubliable partout au Québec : Montréal, Outaouais, Québec et plus !</p>
+    </header>
+    <section id="about">
+        <h2>Une soirée mémorable avec DJFêtePro</h2>
+        <p>Notre agence spécialisée en mariages offre une expérience complète pour <strong>999 \$</strong>. Nous couvrons tout le Québec avec un service professionnel incluant :</p>
+        <ul>
+            <li><strong>Prix unique : 999 \$</strong> pour une soirée complète.</li>
+            <li><strong>Équipement premium</strong> : haut-parleurs, contrôleur DJ, lumières professionnelles.</li>
+            <li><strong>Animation dynamique</strong> : ambiance adaptée à vos goûts.</li>
+            <li><strong>Jeux sur demande</strong> : animations personnalisées pour vos invités.</li>
+            <li><strong>Déplacement</strong> : partout au Québec (Montréal, Outaouais, Québec, etc.).</li>
+        </ul>
+        <img src="equipement.jpg" alt="Équipement DJFêtePro" style="max-width: 100%; height: auto; border-radius: 10px; margin-top: 1rem;">
+        <h3>Témoignages</h3>
+        <p>"DJFêtePro a fait vibrer notre mariage ! Ambiance parfaite et jeux incroyables !" - Marie & Jean, Montréal</p>
+        <p>"Service pro, tout était parfait pour notre soirée à Québec !" - Sophie & Marc, Québec</p>
+    </section>
+    <section id="contact">
+        <h2>Réservez votre soirée maintenant !</h2>
+        <form id="bookingForm" action="https://formspree.io/f/xzzvozqo" method="POST">
+            <label for="name">Nom :</label>
+            <input type="text" id="name" name="name" required>
+            <label for="email">Courriel :</label>
+            <input type="email" id="email" name="email" required>
+            <label for="date">Date du mariage :</label>
+            <input type="date" id="date" name="date" required>
+            <label for="location">Lieu (ville) :</label>
+            <input type="text" id="location" name="location" required>
+            <label for="games">Jeux/Animations souhaités (facultatif) :</label>
+            <textarea id="games" name="games" rows="4"></textarea>
+            <button type="submit">Obtenir un devis</button>
+        </form>
+    </section>
+    <footer>
+        <p>&copy; 2025 DJFêtePro. Tous droits réservés.</p>
+        <p>Contact : <a href="mailto:djfetepro@gmail.com">djfetepro@gmail.com</a></p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
